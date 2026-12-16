@@ -1,6 +1,6 @@
 # Porting T-SEDR
 
-Keep the [OMP implementation](../extensions/tsedr-runtime.ts) as a behavioral reference. The [older Pi source](../reference/pi/tsedr-runtime.ts) uses a different SDK. Its original manifest is omitted because it recommended restoring whole files after failures, which can discard user work. Use the [current recovery policy](../PI-CORE-MANIFEST.md) when designing a port.
+Keep the [OMP implementation](../extensions/tsedr-runtime.ts) as a behavioral reference. Use the [current recovery policy](../PI-CORE-MANIFEST.md) when designing a port.
 
 ## Start with one harness
 

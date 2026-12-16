@@ -7,7 +7,6 @@ T-SEDR helps a coding agent notice when it stops making progress. It tracks shel
 | Harness | Status |
 | --- | --- |
 | Oh My Pi (OMP) | [Working extension](extensions/tsedr-runtime.ts) tested with 19.6.1 |
-| Pi | [Earlier source](reference/pi/tsedr-runtime.ts) for porting only. Untested here and missing the OMP improvements |
 | Hermes Agent, OpenClaw, Codex, Claude Code | Adapter targets. No integrations included |
 
 The [core manifest](PI-CORE-MANIFEST.md) describes the behavior in plain language. Prompt instructions alone cannot track jobs or enforce decisions. See the [porting guide](docs/porting.md).
